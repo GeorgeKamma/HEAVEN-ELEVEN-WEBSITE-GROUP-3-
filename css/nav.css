@@ -2,11 +2,23 @@ body{
     margin: 0;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     box-sizing: border-box;
+    background-color: antiquewhite;
 }
 .nav{
  background-color: bisque;
- 
-
+ position: fixed;
+ top: 0;
+ left: 0;
+ width: 100%;
+ box-shadow: 0 4px 8px rgb(30, 37, 39);
+ z-index: 1000;
+}
+.active{
+     background-color: rgb(147, 188, 188);
+    border: 1px solid rgb(147, 188, 188);
+    border-radius: 0 0 40px 40px ;
+    font-size: 22px;
+    font-weight: 700; 
 }
 nav{
     
@@ -14,12 +26,13 @@ nav{
     margin-right: 5rem;
     display: flex;
     align-items: center;
+    justify-content: center;
    
 }
 nav img{
     margin-top: 1rem;
     width: 40px;
-    margin-right: 170px;
+    margin-right: 500px;
 }
 nav ul{
     margin-top: 1rem;
@@ -29,13 +42,97 @@ nav ul{
 nav li a{
     text-align: center;
     text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font: 600;
+    padding: 20px 30px;
+    margin: 0;
 
 }
+nav li a:hover{
+    background-color: rgb(147, 188, 188);
+    border: 1px solid rgb(147, 188, 188);
+    border-radius: 0 0 40px 40px ;
+    font-size: 22px;
+    font-weight: 700;
+}
+.Explore{
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    border: 1px solid aqua;
+    padding: 5px;
+    border-radius: 10px 0;
+    background-color: aqua;
+}
+.Explore:hover{
+    background-color: antiquewhite;
+    border: antiquewhite;
+    box-shadow: 0 4px 20px rgb(30, 37, 39);
+}
+
 nav li{
     list-style: none;
-    margin: 0 40px 0 40px;
     align-items: center;
 }
 nav .Explore{
-    margin-left: 500px;
+    margin-left: 300px;
+}
+
+/*------footer  start here-------*/
+.footer{
+    background-color: rgb(88, 87, 87);
+    margin-top: 30px;
+}
+.footer-detail{
+    display: flex;
+}
+.footer-detail img{
+    width: 40px;
+    margin-left: 100px;
+    margin-top: 30px;
+    display: block;
+}
+.foot-head{
+    margin-left: 200PX;
+}
+.foot-head h1{
+    font-size: 30px;
+    font-weight: 900;
+    padding-left: 5px;
+    color: black;
+}
+.foot-head p{
+    font-size: 15px;
+    color: rgb(42, 41, 40);
+}
+.footer-item{
+    display: block;
+    margin-top: 20px;
+    margin-left: 200px;
+}
+.copyright{
+    text-align: center;
+}
+.footer-links{
+    text-align: center;
+    
+}
+.footer-links a{
+    color: antiquewhite;
+    text-decoration: none;
+    font-size: 11px;
+}
+.division{
+    width: 180px;
+    margin-bottom: 0;
+}
+.developer p{
+padding: 0;
+margin: 0;
+color: black;
+}
+.developer a{
+    color: aqua;
 }
